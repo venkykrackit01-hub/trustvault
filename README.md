@@ -1,7 +1,7 @@
 # TrustVault
-Node/Express + Postgres. Files stored in Postgres (`bytea`, 10 MB cap), never publicly addressable.
-
 **Live app:** https://trustvault-1-ri0f.onrender.com
+
+Node/Express + Postgres. Files stored in Postgres...
 
 > The first load can take about a minute because the free Render tier sleeps.
 
